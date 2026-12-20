@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="254" viewBox="0 0 720 254" role="img" aria-labelledby="title" aria-describedby="byline">
+  <title id="title">Andrea</title>
+  <desc id="byline">AI tooling and product apps in TypeScript</desc>
+  <rect width="720" height="254" rx="18" fill="#f7f1e6"/>
+  <text x="48" y="63" fill="#994025" font-family="system-ui, sans-serif" font-size="25" font-weight="700" letter-spacing="3">DEVELOPER PORTFOLIO</text>
+  <text x="44" y="156" fill="#2d241c" font-family="Georgia, 'Times New Roman', serif" font-size="104" letter-spacing="-5">Andrea</text>
+  <path d="M48 176h624" stroke="#b49c81" stroke-width="2"/>
+  <text x="48" y="218" fill="#2d241c" font-family="system-ui, sans-serif" font-size="30">AI tooling and product apps in TypeScript</text>
+</svg>

@@ -1,10 +1,8 @@
 <div align="center">
 
-<h1>Hi there, I'm Andrea <img src="https://media.giphy.com/media/KGMzZvWa5su2O5LCVR/source.gif" width="40" height="40" alt="Waving hand" /></h1>
+<h1><img src="./assets/profile-banner.svg" width="720" alt="Andrea — AI tooling and product apps in TypeScript" /></h1>
 
-<h3>TypeScript developer building AI tooling and product apps</h3>
-
-<a href="https://www.linkedin.com/in/andrea-m-0b40051bb/">![LinkedIn URL](https://img.shields.io/twitter/url?label=LinkedIn&logo=LinkedIn&style=social&url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fandrea-m-0b40051bb%2F)</a>&nbsp;&nbsp;<a href="https://discord.dog/707645249434026034">![Discord URL](https://img.shields.io/twitter/url?label=Discord&logo=Discord&style=social&url=https%3A%2F%2Fdiscord.com)</a>
+<p><a href="https://www.linkedin.com/in/andrea-m-0b40051bb/"><img src="./assets/linkedin-badge.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://discord.dog/707645249434026034"><img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&amp;logoColor=white" alt="Discord" /></a></p>
 
 </div>
 
@@ -21,16 +19,17 @@
 
 | Area | Stack |
 | :--- | :--- |
+| **AI agents** | ![Cursor](https://img.shields.io/badge/Cursor-20232A?style=for-the-badge&logo=cursor&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-A54B34?style=for-the-badge&logo=claude&logoColor=white) |
 | **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-C3002F?style=for-the-badge&logo=angular&logoColor=white) |
 | **Mobile** | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white) |
-| **APIs** | ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) |
 | **Learning** | ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![Mastra](https://img.shields.io/badge/Mastra-333333?style=for-the-badge) |
 
 ## 🚀 Featured projects
 
 | Project | What it does |
 | :--- | :--- |
+| 🛎️ [**concierge**](https://github.com/andrmaz/concierge) | TypeScript demo of a financial assistant with Mastra, Langfuse tracing and evaluations, and PII masking |
 | 🧠 [**cortex**](https://github.com/andrmaz/cortex) | Organizational knowledge context retrieval for AI tools |
 | 🐝 [**swarm**](https://github.com/andrmaz/swarm) | Autonomous multi-agent system orchestrator for issues management |
 | 🛠️ [**kaizen**](https://github.com/andrmaz/kaizen) | A TypeScript utilities library for building AI applications |
